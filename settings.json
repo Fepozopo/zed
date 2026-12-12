@@ -128,7 +128,7 @@
       },
       {
         "provider": "openai-subscribed",
-        "model": "gpt-6.2-astra",
+        "model": "gpt-6.3-astra",
         "enable_thinking": true,
         "effort": "high",
       },
@@ -141,7 +141,7 @@
     },
     "inline_assistant_model": {
       "provider": "openai-subscribed",
-      "model": "gpt-6.1-sol",
+      "model": "gpt-6.2-sol",
       "enable_thinking": true,
       "effort": "high",
     },
