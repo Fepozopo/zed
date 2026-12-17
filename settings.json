@@ -139,12 +139,6 @@
       "enable_thinking": true,
       "effort": "high",
     },
-    "inline_assistant_model": {
-      "provider": "openai-subscribed",
-      "model": "gpt-6.2-sol",
-      "enable_thinking": true,
-      "effort": "high",
-    },
     "commit_message_model": {
       "provider": "openai-subscribed",
       "model": "gpt-6-luna",
